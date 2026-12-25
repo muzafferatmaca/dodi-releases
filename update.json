@@ -1,4 +1,4 @@
 {
-  "feed" : "{\"dmg\":\"https://github.com/muzafferatmaca/dodi-releases/releases/download/v0.22.0/Dodi-0.22.0.dmg\",\"latest\":\"0.22.0\",\"notes\":\"https://github.com/muzafferatmaca/dodi-releases/releases/tag/v0.22.0\",\"signature\":\"t+NnUjwKUSf/jcDAopwlpsG/HbBO/eVJYb2z5lRvAFINKPQ/XXQTxYUGHVpifHctAserBSLscFw8Bt8rfJBeAA==\",\"size\":7272484}",
-  "signature" : "sEFgEUfK921HvgIIGIOjj7Cp1+twvayCHzlVG5miBXO+w0mqkiQZsYF+UCoQvtWpZUl8gTes25U4c3uDDtioCg=="
+  "feed" : "{\"dmg\":\"https://github.com/muzafferatmaca/dodi-releases/releases/download/v0.22.0/Dodi-0.22.0.dmg\",\"latest\":\"0.22.0\",\"min\":\"0.22.0\",\"notes\":\"https://github.com/muzafferatmaca/dodi-releases/releases/tag/v0.22.0\",\"signature\":\"Qovj0bAXTrKtZl7YQmTmsszrkxtwWY4/AMy9VisDY0OMDiLokzth0KoTqlDQ7t8cXrtE1r0Xxg/kIUxj4LXCCw==\",\"size\":7272484}",
+  "signature" : "rYs5TTOkdlaBWhnEr6LjFWRismbf/BXGuDryRPvu8Bj75a+YqArHGkgr98lMvT1h6vGEYNCr6czxUPRJ5Pu1CQ=="
 }
