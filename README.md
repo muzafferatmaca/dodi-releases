@@ -42,7 +42,7 @@ xattr -dr com.apple.quarantine /Applications/Dodi.app
 
 ## Updates
 
-Once a day Dodi reads [`update.json`](update.json) from this repository. When a newer version is there, the panel offers it; **Update** downloads the disk image, checks it and restarts Dodi.
+Once a day, and when you open its panel (at most every half hour), Dodi reads [`update.json`](update.json) from this repository. When a newer version is there, the panel offers it; **Update** downloads the disk image, checks it and restarts Dodi.
 
 - The file and every disk image are signed with the developer's key (Ed25519). Dodi installs nothing that does not carry that signature, wherever it came from.
 - Nothing about you or your Mac is sent: it is a plain download of a public file.
@@ -50,7 +50,16 @@ Once a day Dodi reads [`update.json`](update.json) from this repository. When a 
 
 ## Privacy
 
-Dodi has no account, no analytics and no server. Apart from the update check above it does not connect to anything. Reading your plan's limits is done by your own installed `claude` and `codex` tools, with their own sign-in; Dodi reads no token, cookie or password. Message text, prompts and tool output are never read or stored.
+Dodi has no account, no analytics and no server. By itself it connects only for the update check above. Two features that are off until you turn them on also connect:
+
+- **Weather** asks [Open-Meteo](https://open-meteo.com) for the place you chose: its rounded coordinates, or the city name while you search. If you use your location, it is rounded to about 10 km first.
+- **Outage news** reads the public status pages of Claude and OpenAI (`status.claude.com`, `status.openai.com`) while an agent is working.
+
+Neither sends an account, a key or a cookie. Like any website, these services and GitHub see the IP address a request comes from.
+
+Reading your plan's limits is done by your own installed `claude` and `codex` tools, with their own sign-in; Dodi reads no token, cookie or password. Message text, prompts and tool output are never read or stored.
+
+If you turn on answering agents from the notch, Dodi reads what the card has to show you: the command or file change waiting for permission, the plan or the question. It is kept in memory only and dropped once you answer.
 
 ## Remove
 
